@@ -1,3 +1,3 @@
 ## Inhaltsverzeichnis
 
-- [Einführung](<wiki/Einfuhrung.md>)
+- [Einführung](<Einfuhrung.md>)
