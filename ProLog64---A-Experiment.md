@@ -1,5 +1,3 @@
-# ProLog64 &nbsp; A Experiment
-
 ## Inhaltsverzeichnis
 
 - [Einführung](<Einfuhrung.md>)
