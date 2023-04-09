@@ -1,5 +1,5 @@
 ## Inhaltsverzeichnis
 
-- [Einfuhrung](<Einfuhrung.md>)
-- [_Sidebar](<_Sidebar.md>)
-- [_Footer](<_Footer.md>)
+- [Einführung](<wiki/Einfuhrung.md>)
+- [_Sidebar](<wiki/_Sidebar.md>)
+- [_Footer](<wiki/_Footer.md>)
