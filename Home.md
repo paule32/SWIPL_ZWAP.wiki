@@ -1,4 +1,4 @@
 ## Inhaltsverzeichnis
 
-- [Einführung](</wiki/Einfuhrung>)
+- [Einführung](</paule32/SWIPL_ZWAP/wiki/Einfuhrung>)
 
