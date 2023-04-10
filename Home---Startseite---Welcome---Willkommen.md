@@ -1,3 +1,0 @@
-## Inhaltsverzeichnis
-
-- [Einführung](<Einfuhrung.md>)
