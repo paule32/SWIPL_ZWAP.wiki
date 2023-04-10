@@ -1,4 +1,4 @@
 ## Inhaltsverzeichnis
 
-- [Einführung](<Einfuhrung.md>)
+- [EinfÃ¼hrung](</wiki/Einfuhrung>)
 
